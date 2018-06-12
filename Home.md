@@ -7,3 +7,4 @@
 * [Листы с характеристиками персонажей](https://vk.com/doc89687368_467984408?hash=78ce33b109fe05d2ea&dl=c5ff862ed0c9ed1541)
 * [Гайдлайны material](https://material.io) (вы же не хотите, чтобы ваше приложение было уродливым?)
 * [Плагин для Android Studio, позволяет добавлять иконки от Google в один клик](https://github.com/konifar/android-material-design-icon-generator-plugin)
+* [Плангин для Android Studio для мониторинга локальной SQLite базы данных в режиме online](https://plugins.jetbrains.com/plugin/8322-sqlscout-sqlite-support-)
